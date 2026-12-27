@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Intelligent Maintenance Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>⚙ Intelligent Maintenance Assistant</h1>
+            <p>AI-Powered Industrial Maintenance Troubleshooting</p>
+        </header>
+
+        <main>
+
+            <!-- Question Section -->
+            <section class="question-card">
+
+                <h2>Ask Your Maintenance Question</h2>
+
+                <textarea
+                    id="question"
+                    placeholder="Example: Why is the motor overheating frequently?"
+                ></textarea>
+
+                <button id="analyzeBtn" onclick="askQuestion()">
+                    Analyze Question
+                </button>
+
+                <p id="loading" class="hidden">
+                    Analyzing your question...
+                </p>
+
+            </section>
+
+            <!-- Answer Section -->
+            <section id="answerSection" class="hidden">
+
+                <div class="answer-card">
+
+                    <h2>AI Analysis Result</h2>
+
+                    <p id="answer"></p>
+
+                </div>
+
+                <!-- Category and Priority -->
+                <div class="details-card">
+
+                    <h3>Category</h3>
+                    <p id="category"></p>
+
+                    <h3>Priority</h3>
+                    <p id="priority"></p>
+
+                </div>
+
+                <!-- Retrieved Chunks -->
+                <div class="chunks-card">
+
+                    <h2>Retrieved Document Chunks</h2>
+
+                    <p class="description">
+                        These document sections were used
+                        by the AI to generate the answer.
+                    </p>
+
+                    <div id="chunks"></div>
+
+                </div>
+
+            </section>
+
+            <!-- Error Message -->
+            <p id="error" class="error"></p>
+
+        </main>
+
+        <footer>
+            <p>
+                Intelligent Maintenance Assistant |
+                Retrieval Augmented Generation (RAG)
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

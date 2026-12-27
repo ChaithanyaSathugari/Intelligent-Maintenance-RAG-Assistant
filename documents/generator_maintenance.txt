@@ -1,0 +1,22 @@
+GENERATOR MAINTENANCE GUIDE
+
+Generator Failure:
+
+Generator failure can occur due to battery problems,
+fuel supply issues, and electrical faults.
+
+Check the battery condition and fuel supply.
+
+Generator Maintenance:
+
+Inspect oil levels, coolant levels,
+battery connections, and fuel filters.
+
+Regular inspection helps maintain generator performance.
+
+Generator Overheating:
+
+Overheating can occur due to insufficient coolant,
+blocked airflow, or cooling system problems.
+
+Inspect coolant levels and ventilation.
